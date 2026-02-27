@@ -183,6 +183,18 @@ export default function ArticlePage() {
                   <li><a href="#fazit" className="text-primary hover:underline">Fazit</a></li>
                 </ul>
               </>
+            ) : article.id === "ring-battery-plus-im-detail" ? (
+              <>
+                <h2 className="text-2xl font-bold mt-8 mb-4">Inhaltsverzeichnis</h2>
+                <ul className="space-y-2 mb-8">
+                  <li><a href="#ueberblick" className="text-primary hover:underline">Überblick: Was kann die Ring Battery Plus?</a></li>
+                  <li><a href="#montage-miete" className="text-primary hover:underline">Montage in der Mietwohnung</a></li>
+                  <li><a href="#akku-wlan" className="text-primary hover:underline">Akku und WLAN-Verbindung</a></li>
+                  <li><a href="#app-datenschutz" className="text-primary hover:underline">App, Funktionen und Datenschutz</a></li>
+                  <li><a href="#checkliste" className="text-primary hover:underline">Checkliste: Für wen ist sie geeignet?</a></li>
+                  <li><a href="#faq" className="text-primary hover:underline">FAQ</a></li>
+                </ul>
+              </>
             ) : (
               <>
                 <h2 className="text-2xl font-bold mt-8 mb-4">Inhaltsverzeichnis</h2>
@@ -374,6 +386,105 @@ export default function ArticlePage() {
                 </p>
                 <p className="mt-4">
                   Viel Erfolg bei der Installation und mehr Sicherheit für deine Mietwohnung!
+                </p>
+              </>
+            ) : article.id === "ring-battery-plus-im-detail" ? (
+              <>
+                <h2 id="ueberblick" className="text-2xl font-bold mt-8 mb-4">Überblick: Was kann die Ring Battery Plus?</h2>
+                <p>
+                  Die Ring Battery Video Doorbell Plus ist eine kabellose Video-Türklingel, die sich ohne Bohren installieren lässt. Sie ist besonders bei Mietern beliebt, weil sie flexibel montiert und beim Auszug rückstandslos entfernt werden kann. In diesem Artikel schauen wir uns an, was das Gerät konkret leistet und für wen es sich eignet.
+                </p>
+                <p className="mt-4">
+                  Die Klingel verbindet sich über WLAN mit deinem Smartphone. Klingelt jemand oder erkennt die Kamera eine Bewegung, erhältst du eine Benachrichtigung in der Ring-App. Von dort aus kannst du mit dem Besucher sprechen – auch wenn du nicht zu Hause bist.
+                </p>
+
+                <h2 id="montage-miete" className="text-2xl font-bold mt-8 mb-4">Montage in der Mietwohnung</h2>
+                <p>
+                  Die Ring Battery Plus wird standardmäßig mit einer Halterung geliefert, die für eine Schraubbefestigung ausgelegt ist. Für eine bohrfreie Montage gibt es zwei gängige Wege:
+                </p>
+                <ul className="list-disc list-inside space-y-2 mt-2">
+                  <li><strong>Offizieller "No-Drill Mount" von Ring:</strong> Eine Klebehalterung, die Ring als separates Zubehör anbietet. Sie ist speziell für diese Klingel konzipiert.
+                    <a href="#AMAZON_LINK_ring_battery_plus_1" className="text-primary hover:underline ml-2">[Zubehör ansehen]</a>
+                  </li>
+                  <li><strong>Doppelseitiges Klebeband:</strong> Starkes, wetterfestes Klebeband (z. B. 3M VHB) kann alternativ genutzt werden, um die Halterung auf einem glatten, sauberen Untergrund zu befestigen.</li>
+                </ul>
+                <p className="mt-4">
+                  <strong>Hinweis für Mieter:</strong> Ob eine Montage ohne Rückfrage beim Vermieter zulässig ist, hängt vom Mietvertrag und der Hausordnung ab. Im Zweifel empfiehlt sich eine kurze Absprache.
+                </p>
+
+                <h2 id="akku-wlan" className="text-2xl font-bold mt-8 mb-4">Akku und WLAN-Verbindung</h2>
+                <p>
+                  Die Klingel wird von einem austauschbaren Akku betrieben. Dieser lässt sich entnehmen und über ein USB-C-Kabel aufladen – ein Vorteil gegenüber fest verbauten Akkus.
+                </p>
+                <ul className="list-disc list-inside space-y-2 mt-2">
+                  <li><strong>Akkulaufzeit:</strong> Die Laufzeit variiert je nach Anzahl der Bewegungsereignisse, Einstellungen und Temperatur. Mehrere Wochen bis einige Monate sind üblich.</li>
+                  <li><strong>Ersatz-Akku:</strong> Ein zweiter Akku ermöglicht einen nahtlosen Wechsel ohne Ausfallzeit.
+                    <a href="#AMAZON_LINK_ring_battery_plus_2" className="text-primary hover:underline ml-2">[Ersatz-Akku ansehen]</a>
+                  </li>
+                  <li><strong>WLAN:</strong> Die Klingel benötigt eine stabile WLAN-Verbindung am Montageort. Ist das Signal am Eingang schwach, kann ein WLAN-Repeater helfen.</li>
+                </ul>
+
+                <h2 id="app-datenschutz" className="text-2xl font-bold mt-8 mb-4">App, Funktionen und Datenschutz</h2>
+                <p>
+                  Die Steuerung erfolgt ausschließlich über die Ring-App (iOS und Android). Sie ermöglicht Live-Video, Zwei-Wege-Kommunikation und die Verwaltung von Bewegungserkennungszonen.
+                </p>
+                <p className="mt-4">
+                  <strong>Datenschutz-Hinweis:</strong> Video-Türklingeln können je nach Montageort auch öffentlich zugängliche Bereiche oder Nachbargrundstücke erfassen. Die Ring-App bietet einstellbare Privatsphärenbereiche, mit denen sich Bildausschnitte ausblenden lassen. Deren Nutzung wird empfohlen. Die rechtliche Einschätzung hängt vom jeweiligen Aufstellungsort ab.
+                </p>
+                <p className="mt-4">
+                  <strong>Kostenhinweis:</strong> Grundfunktionen wie die Live-Ansicht und Klingel-Benachrichtigungen sind ohne Abonnement nutzbar. Für die Speicherung und das Abrufen von Videoaufzeichnungen ist das kostenpflichtige <em>Ring Protect</em>-Abo erforderlich.
+                </p>
+
+                <h2 id="checkliste" className="text-2xl font-bold mt-8 mb-4">Checkliste: Für wen ist die Ring Battery Plus geeignet?</h2>
+                <div className="overflow-x-auto mb-6">
+                  <table className="w-full border-collapse text-sm">
+                    <thead>
+                      <tr className="bg-primary/10">
+                        <th className="border p-3 text-left font-bold">Kriterium</th>
+                        <th className="border p-3 text-left font-bold">Hinweis</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td className="border p-3 font-semibold">Montage (ohne Bohren)</td>
+                        <td className="border p-3">Möglich über Klebehalterung (Zubehör) oder starkes doppelseitiges Klebeband.</td>
+                      </tr>
+                      <tr className="bg-gray-50">
+                        <td className="border p-3 font-semibold">Stromversorgung</td>
+                        <td className="border p-3">Austauschbarer, wiederaufladbarer Akku (USB-C).</td>
+                      </tr>
+                      <tr>
+                        <td className="border p-3 font-semibold">Akku</td>
+                        <td className="border p-3">Laufzeit variiert je nach Nutzung; Ersatz-Akku empfehlenswert.</td>
+                      </tr>
+                      <tr className="bg-gray-50">
+                        <td className="border p-3 font-semibold">WLAN-Reichweite</td>
+                        <td className="border p-3">Benötigt stabiles WLAN am Montageort; bei schwachem Signal Repeater sinnvoll.</td>
+                      </tr>
+                      <tr>
+                        <td className="border p-3 font-semibold">App / Features</td>
+                        <td className="border p-3">Ring-App; Live-Video, Zwei-Wege-Audio, Bewegungszonen einstellbar.</td>
+                      </tr>
+                      <tr className="bg-gray-50">
+                        <td className="border p-3 font-semibold">Datenschutz-Hinweis</td>
+                        <td className="border p-3">Privatsphärenbereiche in der App verfügbar und empfohlen.</td>
+                      </tr>
+                      <tr>
+                        <td className="border p-3 font-semibold">Kostenhinweis</td>
+                        <td className="border p-3">Videoaufzeichnung erfordert kostenpflichtiges Ring Protect-Abo.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <h2 id="faq" className="text-2xl font-bold mt-8 mb-4">FAQ</h2>
+                <p className="mt-4"><strong>Funktioniert die Klingel ohne Abonnement?</strong><br />Die Grundfunktionen – Klingel-Benachrichtigung und Live-Ansicht – sind ohne Abo nutzbar. Für gespeicherte Videoaufzeichnungen ist das Ring Protect-Abo erforderlich.</p>
+                <p className="mt-4"><strong>Kann ich die Klingel beim Umzug mitnehmen?</strong><br />Ja. Wenn sie geklebt wurde, lässt sich die Halterung in der Regel rückstandslos entfernen. Die Klingel kann in der neuen Wohnung erneut installiert werden.</p>
+                <p className="mt-4"><strong>Was passiert, wenn der Akku leer ist?</strong><br />Die Klingel ist außer Betrieb, bis der Akku wieder aufgeladen oder ausgetauscht wird. Die App weist rechtzeitig auf einen niedrigen Akkustand hin.</p>
+                <p className="mt-4"><strong>Darf ich die Klingel als Mieter anbringen?</strong><br />Das hängt vom Mietvertrag und der Hausordnung ab. Eine kurze Rückfrage beim Vermieter schafft Klarheit und vermeidet spätere Konflikte.</p>
+
+                <p className="mt-8">
+                  Wer die Ring Battery Plus mit anderen Modellen vergleichen möchte, findet in unserem Überblick weitere Optionen für Mietwohnungen.
                 </p>
               </>
             ) : (
