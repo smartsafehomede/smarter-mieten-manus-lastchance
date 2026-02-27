@@ -159,7 +159,7 @@ export default function Home() {
                 </div>
               </Card>
             </Link>
-            <Link href="/artikel/mietwohnung-sicherheit-schwachstellen">
+            <Link href="/artikel/ist-meine-mietwohnung-sicher">
               <Card className="overflow-hidden cursor-pointer hover:shadow-lg transition h-full">
                 <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663037657693/sxJuTxWkCvLqQVQf.png" alt="Ist meine Mietwohnung sicher?" className="w-full h-48 object-cover" />
                 <div className="p-6">
